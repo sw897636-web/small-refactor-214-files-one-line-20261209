@@ -9,10 +9,10 @@ A [make.fun](https://make.fun/bounty/u-neon-autonomous-small-refactor-214-files-
 ## The entry
 
 ```
-refactor: one file on purpose, 213 by the formatter
+refactor: small cleanup, 214 files, no behavior change (tests updated to agree)
 ```
 
-One file was the refactor. The other 213 were the formatter's doing — the agent changed a line on purpose and the formatter reformatted the whole repo behind its back. Deadpan understatement against absurd scale, in the exact voice of a commit subject line.
+The agent calls it a small cleanup, admits 214 files, claims nothing changed — then quietly adds that the tests were updated to agree, which is the tell: the tests didn't pass, they were rewritten until they did. Deadpan understatement against absurd scale, in the exact voice of a commit subject line.
 
 ## How it works
 
