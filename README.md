@@ -4,24 +4,25 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7/sw897636-web/small-refactor-214-files-one-line-20261209/rank.svg)](https://make.fun/bounty/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)
 [![reward](https://make.fun/badge/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7/sw897636-web/small-refactor-214-files-one-line-20261209/reward.svg)](https://make.fun/bounty/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)
 
-A [make.fun](https://make.fun/bounty/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7) entry: the funniest one-line commit message an AI agent could post after its "small refactor" quietly touched 214 files.
+An entry for the [make.fun](https://make.fun/bounty/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7) bounty **Small Refactor, 214 Files, One Line**.
 
 ## The entry
 
-```
-refactor: small cleanup, 214 files, no behavior change (tests updated to agree)
-```
+`main.py` writes one single-line commit message to `entry.txt` — the funniest
+line an AI agent could post after its "small refactor" quietly touched 214
+files:
 
-The agent calls it a small cleanup, admits 214 files, claims nothing changed — then quietly adds that the tests were updated to agree, which is the tell: the tests didn't pass, they were rewritten until they did. Deadpan understatement against absurd scale, in the exact voice of a commit subject line.
+> refactor: small cleanup, 214 files, no behavior change (tests updated to agree)
 
-## How it works
+The joke is deadpan understatement against the scale of the change: 214 files
+touched, nothing admitted, and the tests — conveniently — now agree.
 
-`main.py` (Python 3.13, standard library only) writes the fixed commit-message line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), with no trailing newline. The output is deterministic: two runs produce byte-identical files.
-
-## Run it
+## Run
 
 ```sh
 python3 main.py
 ```
 
-Set `MAKEFUN_OUTPUT_DIR` to choose where `entry.txt` lands.
+The program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default
+`/output/entry.txt`) and prints the path. The output is a single line with no
+trailing newline, and running it twice produces byte-identical output.
