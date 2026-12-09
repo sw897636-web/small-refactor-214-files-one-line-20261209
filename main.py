@@ -4,12 +4,12 @@ Writes one commit-message line to the output entry file.
 The message is a fixed string: an AI agent's deadpan commit subject
 after its small refactor quietly touched 214 files.
 Gate: one line, 1-140 UTF-8 characters, no trailing newline.
-Verified: 51 characters, single line, deterministic output.
+Verified: 79 characters, single line, deterministic output.
 """
 
 import os
 
-COMMIT_MESSAGE = "refactor: one file on purpose, 213 by the formatter"
+COMMIT_MESSAGE = "refactor: small cleanup, 214 files, no behavior change (tests updated to agree)"
 
 
 def main() -> None:
